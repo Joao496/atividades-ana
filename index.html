@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ONG Heróis do Amanhã - Inspirada em Ben 10, atuamos em causas sociais, ambientais e educação para jovens.">
+    <meta name="keywords" content="ONG, Ben 10, responsabilidade social, meio ambiente, educação, jovens, voluntariado">
+    <meta name="author" content="ONG Heróis do Amanhã">
+    <title>ONG Heróis do Amanhã - Ben 10</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            animation: fundoPiscando 4s infinite;
+            text-align: center;
+        }
+
+        header, section, footer {
+            margin: 20px auto;
+            padding: 20px;
+            max-width: 800px;
+            border: 5px solid red;
+            border-radius: 15px;
+            animation: bordaPiscando 2s infinite;
+        }
+
+        header h1, header p {
+            animation: textoPiscando 2s infinite;
+        }
+
+
+        img {
+            max-width: 100%;
+            width: 300px;
+            height: auto;
+            margin-top: 10px;
+        }
+
+        @keyframes fundoPiscando {
+            0% { background-color: #ff0000; }
+            20% { background-color: #ff9900; }
+            40% { background-color: #ffff00; }
+            60% { background-color: #00ff00; }
+            80% { background-color: #00ccff; }
+            100% { background-color: #9900ff; }
+        }
+
+        @keyframes bordaPiscando {
+            0%   { border-color: #ff0000; }
+            25%  { border-color: #00ff00; }
+            50%  { border-color: #0000ff; }
+            75%  { border-color: #ffff00; }
+            100% { border-color: #ff00ff; }
+        }
+
+        @keyframes textoPiscando {
+            0%   { color: white; text-shadow: 2px 2px 5px black; }
+            25%  { color: yellow; text-shadow: 2px 2px 5px red; }
+            50%  { color: black; text-shadow: 2px 2px 5px white; }
+            75%  { color: lime; text-shadow: 2px 2px 5px blue; }
+            100% { color: cyan; text-shadow: 2px 2px 5px purple; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ONG Heróis do Amanhã</h1>
+        <p>Inspirada por Ben 10, lutando por um futuro melhor.</p>
+        <img src="ben10.png" alt="Ben10">
+    </header>
+
+
+    <section id="missao">
+        <h2>Missão</h2>
+        <p>Promover a transformação social e ambiental por meio da educação, tecnologia e valores heroicos baseados no exemplo de Ben 10.</p>
+        <img src="ben.png" alt="Ben10"> 
+    </section>
+
+
+    <section id="visao">
+        <h2>Visão</h2>
+        <p>Ser uma referência nacional no desenvolvimento de jovens protagonistas, conscientes e engajados com o planeta.</p>
+        <img src="10.png" alt="ben">
+    </section>
+
+
+    <section id="valores">
+        <h2>Valores</h2>
+        <ul>
+            <li>Coragem</li>
+            <li>Responsabilidade</li>
+            <li>Inclusão</li>
+            <li>Respeito à diversidade</li>
+            <li>Inovação</li>
+        </ul>
+    </section>
+
+
+    <footer>
+        <p>&copy; 2025 ONG Heróis do Amanhã. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
